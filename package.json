@@ -27,11 +27,11 @@
     "verify:iroh-registry": "npx tsx ./scripts/verifyIrohRegistry.ts"
   },
   "devDependencies": {
-    "@tsconfig/node20": "^20.1.4",
+    "@tsconfig/node20": "^20.1.10",
     "aws-cdk-lib": "2.124.0",
     "constructs": "10.3.0",
     "prettier": "^3.3.3",
-    "sst": "^2.40.3",
+    "sst": "^4.17.1",
     "tsx": "^4.22.5",
     "typescript": "^5.4.2"
   },
